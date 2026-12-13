@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Díptico · «Mamá, he perdido el móvil» · estafas.nojau.es</title>
+<meta name="robots" content="noindex">
+<!-- Fuente del díptico. El PDF se genera con Chrome sin cabeceras:
+     google-chrome --headless --no-pdf-header-footer --print-to-pdf=diptico-familiar-en-apuros.pdf diptico.html
+     Hoja A4 apaisada, dos caras. Cara 1 (exterior): contraportada | portada. Cara 2 (interior): señales | qué hacer. -->
+<style>
+@font-face{font-family:"Fraunces";font-weight:100 900;src:url(../../fonts/fraunces-opsz-normal.woff2) format("woff2")}
+@font-face{font-family:"Fraunces";font-style:italic;font-weight:100 900;src:url(../../fonts/fraunces-opsz-italic.woff2) format("woff2")}
+@font-face{font-family:"Instrument Sans";font-weight:400;src:url(../../fonts/instrument-sans-400.woff2) format("woff2")}
+@font-face{font-family:"Instrument Sans";font-weight:600;src:url(../../fonts/instrument-sans-600.woff2) format("woff2")}
+@page{size:A4 landscape;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{font-family:"Instrument Sans",Arial,sans-serif;color:#16212e;background:#fff}
+.sheet{width:297mm;height:210mm;display:grid;grid-template-columns:1fr 1fr;page-break-after:always;break-after:page;overflow:hidden}
+.sheet:last-child{page-break-after:auto;break-after:auto}
+.panel{padding:13mm 13mm 13mm;display:flex;flex-direction:column;background:#f4f0e8;position:relative}
+.panel+.panel{border-left:0.3mm dashed #d6cdbd}
+.dark{background:#16212e;color:#f4f0e8}
+.eyebrow{font-size:12.5pt;letter-spacing:.12em;text-transform:uppercase;font-weight:600;color:#a3491f}
+.dark .eyebrow{color:#e39a78}
+h1{font-family:"Fraunces",Georgia,serif;font-weight:400;font-size:42pt;line-height:1.05;letter-spacing:-.01em;margin-top:6mm}
+h1 em{font-style:italic;color:#a3491f}
+h2{font-family:"Fraunces",Georgia,serif;font-weight:500;font-size:30pt;line-height:1.1;margin-bottom:5mm}
+p,li{font-size:16.5pt;line-height:1.35}
+.lead{margin-top:6mm;color:#3c4756}
+.chat{background:#e7ddd0;border-radius:3mm;padding:5mm;margin-top:7mm}
+.chat .from{font-size:12pt;color:#5a6270;margin-bottom:2.5mm}
+.bubble{background:#fff;border-radius:1mm 4mm 4mm 4mm;padding:3.5mm 4.5mm;margin-bottom:3mm;font-size:16.5pt;line-height:1.3}
+.bubble:last-child{margin-bottom:0}
+.foot{margin-top:auto;font-size:13pt;color:#5a6270;padding-top:5mm}
+.foot b{color:#16212e;font-size:17pt}
+.dark .foot{color:#c9cfd6}.dark .foot b{color:#f4f0e8}
+ul.signs{list-style:none}
+ul.signs li{border-left:2mm solid #a3491f;background:#fff;padding:2.2mm 4.5mm;margin-bottom:2.5mm}
+ul.signs b{display:block}
+ol.steps{list-style:none;counter-reset:s}
+ol.steps li{counter-increment:s;display:grid;grid-template-columns:11mm 1fr;gap:3mm;align-items:start;margin-bottom:5.5mm}
+ol.steps li::before{content:counter(s);font-family:"Fraunces",Georgia,serif;font-size:28pt;line-height:1;color:#a3491f;text-align:center}
+.dark ol.steps li::before{color:#e39a78}
+.note{background:#f0dccf;border-radius:2mm;padding:3.5mm 4.5mm;margin-top:3mm;font-size:14.5pt;line-height:1.3}
+.rule{border:0.6mm solid #e39a78;border-radius:2mm;padding:5mm 6mm;margin-top:auto}
+.rule p{font-family:"Fraunces",Georgia,serif;font-size:21pt;line-height:1.25}
+.rule em{font-style:italic;color:#e39a78}
+.help{margin-top:6mm}
+.help .num{font-family:"Fraunces",Georgia,serif;font-size:56pt;line-height:1;color:#e39a78}
+.help p{margin-top:2mm}
+.small{font-size:14pt;color:#c9cfd6}
+</style>
+</head>
+<body>
+
+<!-- Cara 1 · exterior -->
+<div class="sheet">
+  <div class="panel dark">
+    <p class="eyebrow">Si ya has pagado</p>
+    <ol class="steps" style="margin-top:6mm">
+      <li><div><b>Llama a tu banco cuanto antes.</b> Cuanto más rápido, más posibilidades de parar el pago.</div></li>
+      <li><div><b>Denuncia</b> en la Policía (091) o la Guardia Civil (062). Lleva capturas de los mensajes.</div></li>
+      <li><div><b>No te avergüences.</b> Le pasa a mucha gente. Contarlo ayuda a que no le pase a otros.</div></li>
+    </ol>
+    <div class="help">
+      <div class="num">017</div>
+      <p><b>Ayuda gratuita y confidencial</b> en ciberseguridad (INCIBE). Todos los días, de 8:00 a 23:00.</p>
+      <p class="small">WhatsApp: 900 116 117 (guárdalo antes en tus contactos)</p>
+    </div>
+    <div class="foot">Más fichas gratuitas en<br><b>estafas.nojau.es</b></div>
+  </div>
+  <div class="panel">
+    <p class="eyebrow">Estafas por WhatsApp o SMS</p>
+    <h1>«Mamá, he perdido el <em>móvil</em>»</h1>
+    <p class="lead">Alguien se hace pasar por tu hijo o tu nieto desde un número nuevo y te pide dinero con prisa.</p>
+    <div class="chat">
+      <p class="from">Número desconocido · Ejemplo</p>
+      <p class="bubble">Hola mamá, se me ha roto el móvil. Este es mi número nuevo, guárdalo.</p>
+      <p class="bubble">¿Me puedes hacer un Bizum? Tengo que pagar una factura hoy. Luego te lo devuelvo.</p>
+    </div>
+    <div class="foot">Material gratuito · Puedes imprimirlo y compartirlo<br><b>estafas.nojau.es</b></div>
+  </div>
+</div>
+
+<!-- Cara 2 · interior -->
+<div class="sheet">
+  <div class="panel">
+    <h2>Cómo reconocerla</h2>
+    <ul class="signs">
+      <li><b>Un número que no conoces.</b> Dice que es su número nuevo.</li>
+      <li><b>Prisa.</b> Tiene que pagar algo hoy mismo.</li>
+      <li><b>Secreto.</b> Te pide que no se lo cuentes a nadie.</li>
+      <li><b>Un pago rápido.</b> Un Bizum o una transferencia a otra cuenta.</li>
+      <li><b>No puede hablar.</b> Siempre hay una excusa para no coger el teléfono.</li>
+    </ul>
+    <p class="note"><b>Ojo:</b> a veces escriben desde el número de siempre porque le han robado el WhatsApp a tu familiar. Si te piden dinero, llama y habla con él.</p>
+  </div>
+  <div class="panel dark">
+    <h2>Qué hacer</h2>
+    <ol class="steps">
+      <li><div><b>No pagues nada,</b> por mucha prisa que te meta.</div></li>
+      <li><div><b>Llama a tu familiar al número de siempre.</b> Si no contesta, llama a otra persona de la familia.</div></li>
+      <li><div><b>Pregúntale algo que solo él sepa.</b> O acordad en familia una palabra clave.</div></li>
+      <li><div><b>Bloquea y denuncia</b> el número en WhatsApp.</div></li>
+    </ol>
+    <div class="rule"><p>Ante la duda, <em>cuelga</em> y llama tú al número de siempre.</p></div>
+  </div>
+</div>
+
+</body>
+</html>

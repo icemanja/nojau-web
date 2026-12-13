@@ -1,0 +1,80 @@
+/* Sección estafas: misma identidad que nojau.es, pensada para lectores mayores:
+   letra grande, mucho contraste, una idea por bloque y botones grandes. */
+@font-face{font-family:"Fraunces";font-style:normal;font-weight:100 900;font-display:swap;src:url(/fonts/fraunces-opsz-normal.woff2) format("woff2")}
+@font-face{font-family:"Fraunces";font-style:italic;font-weight:100 900;font-display:swap;src:url(/fonts/fraunces-opsz-italic.woff2) format("woff2")}
+@font-face{font-family:"Instrument Sans";font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/instrument-sans-400.woff2) format("woff2")}
+@font-face{font-family:"Instrument Sans";font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/instrument-sans-600.woff2) format("woff2")}
+:root{
+  --paper:#f4f0e8; --paper-2:#ebe5d9; --ink:#16212e; --ink-2:#3c4756; --muted:#5a6270;
+  --line:#d6cdbd; --accent:#a3491f; --accent-soft:#f0dccf; --accent-dark-bg:#e39a78;
+  --serif:"Fraunces",Georgia,"Times New Roman",serif;
+  --sans:"Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:21px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:var(--accent)}
+.wrap{max-width:860px;margin:0 auto;padding:0 24px}
+.skip{position:absolute;left:-9999px;top:8px;background:var(--ink);color:var(--paper);padding:12px 18px;font-weight:600}
+.skip:focus{left:16px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+
+header.top{border-bottom:1px solid var(--line);background:var(--paper)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;min-height:72px;gap:16px;flex-wrap:wrap}
+.site{font-family:var(--serif);font-size:24px;font-weight:500;color:var(--ink);text-decoration:none}
+.site i{font-style:normal;color:var(--accent)}
+.back{font-size:18px;font-weight:600;color:var(--ink);text-decoration:none;border-bottom:2px solid var(--line)}
+
+h1{font-family:var(--serif);font-weight:400;font-size:clamp(38px,6vw,56px);line-height:1.1;letter-spacing:-.015em}
+h1 em{font-style:italic;color:var(--accent)}
+h2{font-family:var(--serif);font-weight:500;font-size:clamp(28px,4vw,36px);line-height:1.2;margin-bottom:18px}
+h3{font-size:23px;font-weight:600;line-height:1.3}
+.eyebrow{font-size:16px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:16px}
+.lead{font-size:24px;color:var(--ink-2);margin-top:20px}
+section{padding:52px 0;border-bottom:1px solid var(--line)}
+section:last-of-type{border-bottom:0}
+
+/* Regla de oro */
+.rule{background:var(--ink);color:var(--paper);padding:36px 32px;border-radius:4px;margin-top:36px}
+.rule p{font-family:var(--serif);font-size:clamp(26px,3.6vw,32px);line-height:1.3}
+.rule p em{font-style:italic;color:var(--accent-dark-bg)}
+.rule small{display:block;font-family:var(--sans);font-size:17px;color:#c9cfd6;margin-top:12px;letter-spacing:.02em}
+
+/* Ayuda 017 */
+.help{border:3px solid var(--accent);background:var(--accent-soft);padding:28px;border-radius:4px}
+.help .num{font-family:var(--serif);font-size:64px;line-height:1;color:var(--accent);font-weight:500}
+.help p{margin-top:10px}
+.help ul{list-style:none;margin-top:14px}
+.help li{padding:6px 0;border-top:1px solid #e0c3b2}
+
+/* Listado de estafas */
+.cats{list-style:none;display:grid;gap:18px}
+.cat{background:#fff;border:2px solid var(--line);border-radius:4px;padding:24px 26px}
+.cat .canal{font-size:15px;letter-spacing:.12em;text-transform:uppercase;font-weight:600;color:var(--muted)}
+.cat h3{margin-top:6px}
+.cat p{color:var(--ink-2);margin-top:6px}
+.cat a.go{display:inline-block;margin-top:14px;font-weight:600;font-size:20px}
+.cat.ready{border-color:var(--ink)}
+.cat.soon h3{color:var(--ink-2)}
+.cat .soon-tag{display:inline-block;margin-top:12px;font-size:16px;background:var(--paper-2);padding:4px 12px;border-radius:2px;color:var(--muted)}
+
+/* Ficha */
+.chat{background:#e7ddd0;border-radius:6px;padding:22px;margin-top:24px;max-width:520px}
+.chat .from{font-size:16px;color:var(--muted);margin-bottom:10px}
+.bubble{background:#fff;border-radius:4px 16px 16px 16px;padding:14px 18px;margin-bottom:12px;font-size:22px;line-height:1.4;max-width:92%}
+.chat .note{font-size:16px;color:var(--muted)}
+.steps{list-style:none;counter-reset:s;display:grid;gap:14px}
+.steps li{counter-increment:s;display:grid;grid-template-columns:56px 1fr;gap:16px;align-items:start;background:#fff;border:2px solid var(--line);border-radius:4px;padding:20px}
+.steps li::before{content:counter(s);font-family:var(--serif);font-size:38px;line-height:1;color:var(--accent);text-align:center}
+.steps b{display:block;font-size:22px}
+.signs{list-style:none;display:grid;gap:12px}
+.signs li{padding:16px 20px 16px 22px;border-left:6px solid var(--accent);background:#fff}
+.signs b{display:block}
+.btn{display:inline-block;padding:18px 28px;border-radius:4px;font-weight:600;font-size:21px;text-decoration:none;background:var(--ink);color:var(--paper);margin-top:8px}
+.btn:hover{background:var(--accent)}
+.btn small{display:block;font-weight:400;font-size:16px;opacity:.85}
+
+footer{background:var(--ink);color:#c9cfd6;font-size:17px;padding:36px 0 48px;margin-top:20px}
+footer p+p{margin-top:10px}
+footer a{color:var(--paper)}
+@media (max-width:560px){body{font-size:20px}.wrap{padding:0 18px}.steps li{grid-template-columns:40px 1fr;gap:12px}.rule{padding:28px 22px}}
+@media print{header.top,footer,.btn,.skip{display:none}body{font-size:14pt}}
