@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Díptico · «Vengo a revisar el gas» · estafas.nojau.es</title>
+<meta name="robots" content="noindex">
+<!-- Fuente del díptico. Hoja A4 apaisada, dos caras. Cara 1 (exterior): contraportada | portada.
+     Cara 2 (interior): señales | qué hacer. PDF: google-chrome --headless --no-pdf-header-footer --print-to-pdf=... -->
+<style>
+@font-face{font-family:"Fraunces";font-weight:100 900;src:url(../../fonts/fraunces-opsz-normal.woff2) format("woff2")}
+@font-face{font-family:"Fraunces";font-style:italic;font-weight:100 900;src:url(../../fonts/fraunces-opsz-italic.woff2) format("woff2")}
+@font-face{font-family:"Instrument Sans";font-weight:400;src:url(../../fonts/instrument-sans-400.woff2) format("woff2")}
+@font-face{font-family:"Instrument Sans";font-weight:600;src:url(../../fonts/instrument-sans-600.woff2) format("woff2")}
+@page{size:A4 landscape;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{font-family:"Instrument Sans",Arial,sans-serif;color:#16212e;background:#fff}
+.sheet{width:297mm;height:210mm;display:grid;grid-template-columns:1fr 1fr;page-break-after:always;break-after:page;overflow:hidden}
+.sheet:last-child{page-break-after:auto;break-after:auto}
+.panel{padding:13mm 13mm 13mm;display:flex;flex-direction:column;background:#f4f0e8;position:relative}
+.panel+.panel{border-left:0.3mm dashed #d6cdbd}
+.dark{background:#16212e;color:#f4f0e8}
+.eyebrow{font-size:12.5pt;letter-spacing:.12em;text-transform:uppercase;font-weight:600;color:#a3491f}
+.dark .eyebrow{color:#e39a78}
+h1{font-family:"Fraunces",Georgia,serif;font-weight:400;font-size:42pt;line-height:1.05;letter-spacing:-.01em;margin-top:6mm}
+h1 em{font-style:italic;color:#a3491f}
+h2{font-family:"Fraunces",Georgia,serif;font-weight:500;font-size:30pt;line-height:1.1;margin-bottom:5mm}
+p,li{font-size:16.5pt;line-height:1.35}
+.lead{margin-top:6mm;color:#3c4756}
+.chat{background:#e7ddd0;border-radius:3mm;padding:5mm;margin-top:7mm}
+.chat .from{font-size:12pt;color:#5a6270;margin-bottom:2.5mm}
+.bubble{background:#fff;border-radius:1mm 4mm 4mm 4mm;padding:3.5mm 4.5mm;margin-bottom:3mm;font-size:16.5pt;line-height:1.3}
+.bubble:last-child{margin-bottom:0}
+.foot{margin-top:auto;font-size:13pt;color:#5a6270;padding-top:5mm}
+.foot b{color:#16212e;font-size:17pt}
+.dark .foot{color:#c9cfd6}.dark .foot b{color:#f4f0e8}
+ul.signs{list-style:none}
+ul.signs li{border-left:2mm solid #a3491f;background:#fff;padding:2.2mm 4.5mm;margin-bottom:2.5mm}
+ul.signs b{display:block}
+ol.steps{list-style:none;counter-reset:s}
+ol.steps li{counter-increment:s;display:grid;grid-template-columns:11mm 1fr;gap:3mm;align-items:start;margin-bottom:5.5mm}
+ol.steps li::before{content:counter(s);font-family:"Fraunces",Georgia,serif;font-size:28pt;line-height:1;color:#a3491f;text-align:center}
+.dark ol.steps li::before{color:#e39a78}
+.note{background:#f0dccf;border-radius:2mm;padding:3.5mm 4.5mm;margin-top:3mm;font-size:14.5pt;line-height:1.3}
+.rule{border:0.6mm solid #e39a78;border-radius:2mm;padding:5mm 6mm;margin-top:auto}
+.rule p{font-family:"Fraunces",Georgia,serif;font-size:21pt;line-height:1.25}
+.rule em{font-style:italic;color:#e39a78}
+.help{margin-top:6mm}
+.help .num{font-family:"Fraunces",Georgia,serif;font-size:56pt;line-height:1;color:#e39a78}
+.help p{margin-top:2mm}
+.small{font-size:14pt;color:#c9cfd6}
+</style>
+</head>
+<body>
+
+<!-- Cara 1 · exterior -->
+<div class="sheet">
+  <div class="panel dark">
+    <p class="eyebrow">Si ya has caído</p>
+    <ol class="steps" style="margin-top:6mm">
+      <li><div><b>Llama al 091 o al 062</b> si te han cobrado o te falta algo.</div></li>
+      <li><div><b>Llama a tu banco</b> si pagaste con tarjeta.</div></li>
+      <li><div><b>Avisa a tu familia y a tus vecinos.</b> Así estarán alerta.</div></li>
+    </ol>
+    <div class="help">
+      <div class="num">091</div>
+      <p><b>Policía Nacional.</b> Guardia Civil: <b>062</b>. Emergencias: <b>112</b>.</p>
+      <p class="small">Llama si alguien insiste en entrar en tu casa.</p>
+    </div>
+    <div class="foot">Más fichas gratuitas en<br><b>estafas.nojau.es</b></div>
+  </div>
+  <div class="panel">
+    <p class="eyebrow">En la puerta de casa</p>
+    <h1>«Vengo a revisar el <em>gas</em>»</h1>
+    <p class="lead">Llaman a tu puerta con uniforme: toca una revisión obligatoria. Te cobran de más o aprovechan para robar.</p>
+    <div class="chat">
+      <p class="from">En la puerta · Ejemplo</p>
+      <p class="bubble">Buenos días, venimos de la compañía del gas. Toca la revisión obligatoria de la caldera.</p>
+      <p class="bubble">Es solo un momento. Se paga ahora, al terminar.</p>
+    </div>
+    <div class="foot">Material gratuito · Puedes imprimirlo y compartirlo<br><b>estafas.nojau.es</b></div>
+  </div>
+</div>
+
+<!-- Cara 2 · interior -->
+<div class="sheet">
+  <div class="panel">
+    <h2>Cómo reconocerla</h2>
+    <ul class="signs">
+      <li><b>Sin cita.</b> No te han avisado antes de la visita.</li>
+      <li><b>Obligatoria y urgente.</b> Dicen que la revisión es obligatoria y no puede esperar.</li>
+      <li><b>Uniforme o tarjeta.</b> Eso no demuestra nada: se falsifican.</li>
+      <li><b>Cobro en el momento.</b> Quieren que pagues allí mismo.</li>
+      <li><b>Vienen dos.</b> Uno te entretiene mientras el otro entra en casa.</li>
+    </ul>
+    <p class="note"><b>Ojo:</b> las compañías avisan antes de una revisión. Si no la esperabas, desconfía.</p>
+  </div>
+  <div class="panel dark">
+    <h2>Qué hacer</h2>
+    <ol class="steps">
+      <li><div><b>No abras</b> a quien no esperas.</div></li>
+      <li><div><b>Pide la identificación</b> y mírala por la mirilla, con la puerta cerrada.</div></li>
+      <li><div><b>Llama tú a tu compañía</b> al teléfono que viene en la factura.</div></li>
+      <li><div><b>Si insiste,</b> llama al 091 (Policía) o al 062 (Guardia Civil).</div></li>
+    </ol>
+    <div class="rule"><p>Si no lo <em>esperabas</em>, no abras la puerta.</p></div>
+  </div>
+</div>
+
+</body>
+</html>

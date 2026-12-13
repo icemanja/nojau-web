@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Díptico · «Le llamamos de su banco» · estafas.nojau.es</title>
+<meta name="robots" content="noindex">
+<!-- Fuente del díptico. Hoja A4 apaisada, dos caras. Cara 1 (exterior): contraportada | portada.
+     Cara 2 (interior): señales | qué hacer. PDF: google-chrome --headless --no-pdf-header-footer --print-to-pdf=... -->
+<style>
+@font-face{font-family:"Fraunces";font-weight:100 900;src:url(../../fonts/fraunces-opsz-normal.woff2) format("woff2")}
+@font-face{font-family:"Fraunces";font-style:italic;font-weight:100 900;src:url(../../fonts/fraunces-opsz-italic.woff2) format("woff2")}
+@font-face{font-family:"Instrument Sans";font-weight:400;src:url(../../fonts/instrument-sans-400.woff2) format("woff2")}
+@font-face{font-family:"Instrument Sans";font-weight:600;src:url(../../fonts/instrument-sans-600.woff2) format("woff2")}
+@page{size:A4 landscape;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{font-family:"Instrument Sans",Arial,sans-serif;color:#16212e;background:#fff}
+.sheet{width:297mm;height:210mm;display:grid;grid-template-columns:1fr 1fr;page-break-after:always;break-after:page;overflow:hidden}
+.sheet:last-child{page-break-after:auto;break-after:auto}
+.panel{padding:13mm 13mm 13mm;display:flex;flex-direction:column;background:#f4f0e8;position:relative}
+.panel+.panel{border-left:0.3mm dashed #d6cdbd}
+.dark{background:#16212e;color:#f4f0e8}
+.eyebrow{font-size:12.5pt;letter-spacing:.12em;text-transform:uppercase;font-weight:600;color:#a3491f}
+.dark .eyebrow{color:#e39a78}
+h1{font-family:"Fraunces",Georgia,serif;font-weight:400;font-size:42pt;line-height:1.05;letter-spacing:-.01em;margin-top:6mm}
+h1 em{font-style:italic;color:#a3491f}
+h2{font-family:"Fraunces",Georgia,serif;font-weight:500;font-size:30pt;line-height:1.1;margin-bottom:5mm}
+p,li{font-size:16.5pt;line-height:1.35}
+.lead{margin-top:6mm;color:#3c4756}
+.chat{background:#e7ddd0;border-radius:3mm;padding:5mm;margin-top:7mm}
+.chat .from{font-size:12pt;color:#5a6270;margin-bottom:2.5mm}
+.bubble{background:#fff;border-radius:1mm 4mm 4mm 4mm;padding:3.5mm 4.5mm;margin-bottom:3mm;font-size:16.5pt;line-height:1.3}
+.bubble:last-child{margin-bottom:0}
+.foot{margin-top:auto;font-size:13pt;color:#5a6270;padding-top:5mm}
+.foot b{color:#16212e;font-size:17pt}
+.dark .foot{color:#c9cfd6}.dark .foot b{color:#f4f0e8}
+ul.signs{list-style:none}
+ul.signs li{border-left:2mm solid #a3491f;background:#fff;padding:2.2mm 4.5mm;margin-bottom:2.5mm}
+ul.signs b{display:block}
+ol.steps{list-style:none;counter-reset:s}
+ol.steps li{counter-increment:s;display:grid;grid-template-columns:11mm 1fr;gap:3mm;align-items:start;margin-bottom:5.5mm}
+ol.steps li::before{content:counter(s);font-family:"Fraunces",Georgia,serif;font-size:28pt;line-height:1;color:#a3491f;text-align:center}
+.dark ol.steps li::before{color:#e39a78}
+.note{background:#f0dccf;border-radius:2mm;padding:3.5mm 4.5mm;margin-top:3mm;font-size:14.5pt;line-height:1.3}
+.rule{border:0.6mm solid #e39a78;border-radius:2mm;padding:5mm 6mm;margin-top:auto}
+.rule p{font-family:"Fraunces",Georgia,serif;font-size:21pt;line-height:1.25}
+.rule em{font-style:italic;color:#e39a78}
+.help{margin-top:6mm}
+.help .num{font-family:"Fraunces",Georgia,serif;font-size:56pt;line-height:1;color:#e39a78}
+.help p{margin-top:2mm}
+.small{font-size:14pt;color:#c9cfd6}
+</style>
+</head>
+<body>
+
+<!-- Cara 1 · exterior -->
+<div class="sheet">
+  <div class="panel dark">
+    <p class="eyebrow">Si ya has caído</p>
+    <ol class="steps" style="margin-top:6mm">
+      <li><div><b>Llama a tu banco cuanto antes.</b> Que bloqueen la tarjeta y paren los pagos.</div></li>
+      <li><div><b>Cambia tus claves</b> de la banca por internet.</div></li>
+      <li><div><b>Denuncia</b> en la Policía (091) o la Guardia Civil (062).</div></li>
+    </ol>
+    <div class="help">
+      <div class="num">017</div>
+      <p><b>Ayuda gratuita y confidencial</b> en ciberseguridad (INCIBE). Todos los días, de 8:00 a 23:00.</p>
+      <p class="small">WhatsApp: 900 116 117 (guárdalo antes en tus contactos)</p>
+    </div>
+    <div class="foot">Más fichas gratuitas en<br><b>estafas.nojau.es</b></div>
+  </div>
+  <div class="panel">
+    <p class="eyebrow">Por teléfono</p>
+    <h1>«Le llamamos de su <em>banco</em>»</h1>
+    <p class="lead">Alguien se hace pasar por tu banco, te asusta con un cargo que no has hecho y te pide un código para «anularlo».</p>
+    <div class="chat">
+      <p class="from">Llamada entrante · Ejemplo</p>
+      <p class="bubble">Le llamamos del departamento de seguridad de su banco. Hay un cargo de 950 € que usted no ha hecho.</p>
+      <p class="bubble">Para anularlo, dígame el código que le acaba de llegar por SMS.</p>
+    </div>
+    <div class="foot">Material gratuito · Puedes imprimirlo y compartirlo<br><b>estafas.nojau.es</b></div>
+  </div>
+</div>
+
+<!-- Cara 2 · interior -->
+<div class="sheet">
+  <div class="panel">
+    <h2>Cómo reconocerla</h2>
+    <ul class="signs">
+      <li><b>Te llaman ellos.</b> O te llega un SMS con un teléfono al que llamar.</li>
+      <li><b>Miedo y prisa.</b> Un cargo raro, la tarjeta o la cuenta bloqueadas.</li>
+      <li><b>Te piden un código.</b> El que te llega por SMS, tus claves o el PIN.</li>
+      <li><b>Una «cuenta segura».</b> Te piden pasar tu dinero a otra cuenta para protegerlo.</li>
+      <li><b>Parece tu banco.</b> El nombre y el número que ves pueden ser falsos.</li>
+    </ul>
+    <p class="note"><b>Ojo:</b> si te piden un código para «anular» una operación, en realidad la estás autorizando tú.</p>
+  </div>
+  <div class="panel dark">
+    <h2>Qué hacer</h2>
+    <ol class="steps">
+      <li><div><b>Cuelga.</b> No des ningún código, clave ni PIN.</div></li>
+      <li><div><b>Llama tú a tu banco</b> al número de la tarjeta o de la app.</div></li>
+      <li><div><b>No llames al teléfono</b> que viene en un SMS.</div></li>
+      <li><div><b>Nunca muevas tu dinero</b> a una «cuenta segura» que te digan por teléfono.</div></li>
+    </ol>
+    <div class="rule"><p>Tu banco nunca te pedirá <em>claves</em> ni códigos por teléfono.</p></div>
+  </div>
+</div>
+
+</body>
+</html>
