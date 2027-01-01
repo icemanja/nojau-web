@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://nojau.goatcounter.com; connect-src 'self' https://nojau.goatcounter.com; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Legal notice & privacy · Javier Doblas</title>
 <meta name="robots" content="index, follow">
@@ -92,9 +93,7 @@
     <span><a href="/en/legal/">Legal notice &amp; privacy</a> · nojau.es</span>
   </div>
 </footer>
-<script>
-document.querySelectorAll('.js-mail').forEach(function(a){var e=a.dataset.u+'@'+a.dataset.d;a.href='mailto:'+e;a.textContent=e;});
-</script>
-<script data-goatcounter="https://nojau.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script src="/assets/mail.js"></script>
+<script data-goatcounter="https://nojau.goatcounter.com/count" async src="/assets/count.js"></script>
 </body>
 </html>
