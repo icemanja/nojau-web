@@ -2,6 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://nojau.goatcounter.com; connect-src 'self' https://nojau.goatcounter.com; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Firma de correo · Javier Doblas</title>
 <meta name="robots" content="noindex">
@@ -55,17 +56,6 @@ linkedin.com/in/javierdoblas</pre>
 <li><b>App Gmail en Android:</b> Ajustes → la cuenta jdoblas@nojau.es → Firma para móvil. Solo admite texto: usa «Copiar texto».</li>
 </ol>
 </main>
-<script>
-document.querySelectorAll('button[data-copy]').forEach(function(b){
-  b.addEventListener('click',function(){
-    var id=b.getAttribute('data-copy'),el=document.getElementById(id),ok=document.getElementById('ok-'+id);
-    try{
-      var r=document.createRange();r.selectNodeContents(el);var s=window.getSelection();s.removeAllRanges();s.addRange(r);
-      var done=document.execCommand('copy');s.removeAllRanges();
-      ok.textContent=done?'Copiada':'Selecciónala y cópiala a mano';
-    }catch(e){ok.textContent='Selecciónala y cópiala a mano';}
-  });
-});
-</script>
+<script src="/assets/copy.js"></script>
 </body>
 </html>
